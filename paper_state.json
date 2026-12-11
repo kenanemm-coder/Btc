@@ -254,9 +254,14 @@
    "equity_try": 41900.28663624834
   },
   {
-   "btc_price": 2478773.0,
+   "btc_price": 2418684.0,
    "date": "2026-12-10",
-   "equity_try": 40715.43933439878
+   "equity_try": 39728.43889742263
+  },
+  {
+   "btc_price": 2396496.0,
+   "date": "2026-12-11",
+   "equity_try": 39363.986739862565
   }
  ],
  "fx_symbol": "USDTTRY",
@@ -270,15 +275,15 @@
  ],
  "health": {
   "consecutive_failures": 0,
-  "data_lag_s": 202.0,
+  "data_lag_s": 2.518,
   "failures": 0,
-  "last_candle_open_ms": 1796887200000,
+  "last_candle_open_ms": 1796948700000,
   "last_error": null,
   "last_error_ms": null,
-  "last_run_ms": 1796887701187,
-  "last_success_ms": 1796887701187,
+  "last_run_ms": 1796949001928,
+  "last_success_ms": 1796949001928,
   "max_consecutive_failures": 0,
-  "runs": 912
+  "runs": 913
  },
  "initial": {
   "rate_time": "2026-10-20T23:31:27+00:00",
@@ -286,12 +291,12 @@
   "usdt": 1000.0,
   "usdt_try_rate": 49.38
  },
- "last_candle_open_ms": 1796887200000,
- "last_price": 2478773.0,
- "last_report_date": "2026-12-09",
- "max_drawdown_pct": 17.576358890055932,
+ "last_candle_open_ms": 1796948700000,
+ "last_price": 2396496.0,
+ "last_report_date": "2026-12-10",
+ "max_drawdown_pct": 20.403592398478448,
  "mode": "PAPER",
- "next_outbox_id": 78,
+ "next_outbox_id": 79,
  "outbox": [],
  "peak_equity_try": 49397.76839036857,
  "position": {
@@ -306,7 +311,7 @@
   "reason": "Alt banda temas + RSI<48 + SMA50 üstü"
  },
  "realized_pnl_try": -7020.551088642329,
- "skipped_stale_signals": 45,
+ "skipped_stale_signals": 54,
  "symbol": "BTCTRY",
  "trades": [
   {
