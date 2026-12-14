@@ -269,8 +269,13 @@
    "equity_try": 40022.49075088578
   },
   {
-   "btc_price": 2466940.0,
+   "btc_price": 2453992.0,
    "date": "2026-12-13",
+   "equity_try": 40022.49075088578
+  },
+  {
+   "btc_price": 2432252.0,
+   "date": "2026-12-14",
    "equity_try": 40022.49075088578
   }
  ],
@@ -285,15 +290,15 @@
  ],
  "health": {
   "consecutive_failures": 0,
-  "data_lag_s": 277.035,
+  "data_lag_s": 69.316,
   "failures": 0,
-  "last_candle_open_ms": 1797155700000,
+  "last_candle_open_ms": 1797212400000,
   "last_error": null,
   "last_error_ms": null,
-  "last_run_ms": 1797156276231,
-  "last_success_ms": 1797156276231,
+  "last_run_ms": 1797212768691,
+  "last_success_ms": 1797212768691,
   "max_consecutive_failures": 0,
-  "runs": 917
+  "runs": 918
  },
  "initial": {
   "rate_time": "2026-10-20T23:31:27+00:00",
@@ -301,12 +306,12 @@
   "usdt": 1000.0,
   "usdt_try_rate": 49.38
  },
- "last_candle_open_ms": 1797155700000,
- "last_price": 2466940.0,
- "last_report_date": "2026-12-12",
+ "last_candle_open_ms": 1797212400000,
+ "last_price": 2432252.0,
+ "last_report_date": "2026-12-13",
  "max_drawdown_pct": 22.27201052065733,
  "mode": "PAPER",
- "next_outbox_id": 82,
+ "next_outbox_id": 83,
  "outbox": [],
  "peak_equity_try": 49397.76839036857,
  "position": null,
