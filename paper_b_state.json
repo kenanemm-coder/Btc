@@ -1560,12 +1560,20 @@
   [
    1798272000000,
    1.0
+  ],
+  [
+   1798286400000,
+   1.0
+  ],
+  [
+   1798300800000,
+   1.0
   ]
  ],
- "last_bar_open_ms": 1798272000000,
+ "last_bar_open_ms": 1798300800000,
  "open_position": null,
  "pending_entry": false,
  "trades": [],
- "updated_utc": "2026-12-26T14:51:23Z",
+ "updated_utc": "2026-12-26T20:05:02Z",
  "version": 1
 }
