@@ -369,7 +369,7 @@
    "equity_try": 41672.888075064286
   },
   {
-   "btc_price": 2433184.0,
+   "btc_price": 2419843.0,
    "date": "2027-01-02",
    "equity_try": 41672.888075064286
   }
@@ -385,15 +385,15 @@
  ],
  "health": {
   "consecutive_failures": 0,
-  "data_lag_s": 287.447,
+  "data_lag_s": 49.824,
   "failures": 0,
-  "last_candle_open_ms": 1798872600000,
+  "last_candle_open_ms": 1798899000000,
   "last_error": null,
   "last_error_ms": null,
-  "last_run_ms": 1798873187101,
-  "last_success_ms": 1798873187101,
+  "last_run_ms": 1798899349311,
+  "last_success_ms": 1798899349311,
   "max_consecutive_failures": 0,
-  "runs": 994
+  "runs": 995
  },
  "initial": {
   "rate_time": "2026-10-20T23:31:27+00:00",
@@ -401,8 +401,8 @@
   "usdt": 1000.0,
   "usdt_try_rate": 49.38
  },
- "last_candle_open_ms": 1798872600000,
- "last_price": 2433184.0,
+ "last_candle_open_ms": 1798899000000,
+ "last_price": 2419843.0,
  "last_report_date": "2027-01-01",
  "max_drawdown_pct": 23.15458489454366,
  "mode": "PAPER",
@@ -411,7 +411,7 @@
  "peak_equity_try": 49397.76839036857,
  "position": null,
  "realized_pnl_try": -7707.111924935714,
- "skipped_stale_signals": 119,
+ "skipped_stale_signals": 120,
  "symbol": "BTCTRY",
  "trades": [
   {
